@@ -1,5 +1,7 @@
 _These tests are purely for achieving consensus on transaction order and timestamps. They do not include the time to process transactions. For example, if every transaction is digitally signed, then a great deal of processing power might be needed to verify hundreds of thousands of digital signatures per second._
 
+_As with prior work, these tests are for achieving consensus on transaction order and timestamps, and assumes nodes are honest. They do not include the time to process transactions._
+
 ***
 
 ### Where should the nodes be located?
@@ -32,6 +34,11 @@ Usually the python Client, but not sure if it is efficient enough, especially co
 ### How do we define performance?
 
 Transactions per Second + Latency between nodes
+
+
+### How do we define latency?
+
+Latency is measured as the average number of seconds from when a client first submits a transaction to a node until when the node knows the transaction’s consensus order and timestamp.
 
 
 ### What should the goal be?
